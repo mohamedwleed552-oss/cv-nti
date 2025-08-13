@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My CV</title>
+    <link rel="stylesheet" href="task.css">
+</head>
+<body>
+
+    <div class="cv-container">
+        <header class="cv-header">
+            <div class="photo">
+                <img src="mo.jpg" alt="Profile Photo">
+            </div>
+            <div class="header-info">
+                <h1>Mohamed Walid</h1>
+                <p class="job-title">Full Stack Developer</p>
+                <p class="summary">full Stack Developer . Skilled in HTML, CSS, JavaScript ,mysql and laravel.</p>
+            </div>
+        </header>
+
+        <main class="cv-main">
+            
+            <section>
+                <h2>Contact</h2>
+                <ul class="contact-info">
+                    <li>Email: mohamedwleed552@gmail.com</li>
+                    <li>Phone: +20 01150549383</li>
+                    <li>Location: Cairo,Egypt</li>
+                    <li>LinkedIn: linkedin.com</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Skills</h2>
+                <ul class="skills">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                     <li>Bootstrab</li>
+                     <li>Mysql</li>
+                    <li>php</li>
+                    <li>Laravel</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Experience</h2>
+                <div class="job">
+                    <h3>Full stack Developer - Nti Company</h3>
+                </div>
+                <div class="job">
+                    <h3>Junior Full Stack Developer </h3>
+                    <p>Created responsive websites and collaborated with backend developers to integrate APIs.</p>
+                </div>
+            </section>
+
+            <section>
+                <h2>Education</h2>
+                <p>bfcai computerand artificial intelegance-benha univercity</p>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
